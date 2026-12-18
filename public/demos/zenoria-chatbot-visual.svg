@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(15,15,15,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="960" height="540" fill="#F5F2EB"/>
+  <rect width="960" height="540" fill="url(#grid)"/>
+
+  <!-- Bold Editorial Yellow Accent Blob -->
+  <path d="M740,120 Q880,150 890,290 Q900,430 760,460 Q620,490 540,390 Q460,290 540,180 Q620,70 740,120 Z" fill="#FFD60A" stroke="#0F0F0F" stroke-width="3"/>
+  <circle cx="170" cy="420" r="82" fill="#0F0F0F"/>
+  <circle cx="170" cy="420" r="44" fill="#F5F2EB"/>
+
+  <!-- Left: Minimalist Browser Wireframe (Live Website Scraper) -->
+  <g transform="translate(56, 118)">
+    <rect x="6" y="6" width="310" height="270" rx="18" fill="#0F0F0F"/>
+    <rect width="310" height="270" rx="18" fill="#FFFFFF" stroke="#0F0F0F" stroke-width="3"/>
+    <rect width="310" height="40" rx="18" fill="#0F0F0F"/>
+    <rect y="22" width="310" height="18" fill="#0F0F0F"/>
+    <circle cx="24" cy="20" r="5" fill="#FFD60A"/>
+    <circle cx="42" cy="20" r="5" fill="#FFFFFF" opacity="0.4"/>
+    <rect x="64" y="11" width="222" height="18" rx="9" fill="#2A2A27"/>
+    <text x="80" y="24" font-family="JetBrains Mono, monospace" font-size="10" fill="#FFD60A">https://university.edu</text>
+
+    <!-- Structured Scraped Content Blocks -->
+    <rect x="24" y="62" width="170" height="18" rx="5" fill="#0F0F0F"/>
+    <rect x="24" y="92" width="262" height="10" rx="4" fill="#ECE8DE"/>
+    <rect x="24" y="110" width="220" height="10" rx="4" fill="#ECE8DE"/>
+
+    <rect x="24" y="138" width="124" height="54" rx="10" fill="#FFD60A" stroke="#0F0F0F" stroke-width="2"/>
+    <text x="86" y="162" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#0F0F0F">ADMISSIONS</text>
+    <text x="86" y="178" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#0F0F0F">LIVE SCRAPE</text>
+
+    <rect x="162" y="138" width="124" height="54" rx="10" fill="#F5F2EB" stroke="#0F0F0F" stroke-width="2"/>
+    <text x="224" y="162" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#0F0F0F">PROGRAMS</text>
+    <text x="224" y="178" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="9" fill="#5C5B54">INDEXED</text>
+
+    <rect x="24" y="208" width="262" height="40" rx="10" fill="#0F0F0F"/>
+    <text x="155" y="232" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="11" font-weight="700" fill="#FFD60A">NO MANUAL DATA ENTRY</text>
+  </g>
+
+  <!-- Connector Beams pulling structured data into Chatbot -->
+  <path d="M366 200 C430 200, 440 200, 502 200" fill="none" stroke="#0F0F0F" stroke-width="4" stroke-dasharray="10 6"/>
+  <path d="M366 260 C430 260, 435 285, 502 285" fill="none" stroke="#FFD60A" stroke-width="6"/>
+  <path d="M366 260 C430 260, 435 285, 502 285" fill="none" stroke="#0F0F0F" stroke-width="2"/>
+  <circle cx="432" cy="200" r="8" fill="#FFD60A" stroke="#0F0F0F" stroke-width="2.5"/>
+  <circle cx="436" cy="272" r="7" fill="#0F0F0F" stroke="#FFD60A" stroke-width="2"/>
+
+  <!-- Right: Floating Multilingual AI Chat Card -->
+  <g transform="translate(502, 76)">
+    <rect x="8" y="8" width="388" height="388" rx="22" fill="#0F0F0F"/>
+    <rect width="388" height="388" rx="22" fill="#FFFFFF" stroke="#0F0F0F" stroke-width="3"/>
+
+    <!-- Header -->
+    <rect width="388" height="58" rx="22" fill="#0F0F0F"/>
+    <rect y="36" width="388" height="22" fill="#0F0F0F"/>
+    <circle cx="32" cy="29" r="14" fill="#FFD60A"/>
+    <circle cx="32" cy="29" r="10" fill="none" stroke="#0F0F0F" stroke-width="1.5"/>
+    <ellipse cx="32" cy="29" rx="5" ry="10" fill="none" stroke="#0F0F0F" stroke-width="1.5"/>
+    <line x1="22" y1="29" x2="42" y2="29" stroke="#0F0F0F" stroke-width="1.5"/>
+    <text x="58" y="27" font-family="Space Grotesk, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Zenoria UniBot</text>
+    <text x="58" y="43" font-family="JetBrains Mono, monospace" font-size="10" fill="#FFD60A">● MULTILINGUAL · LIVE RAG</text>
+
+    <!-- Chat Bubble 1 (User) -->
+    <rect x="134" y="84" width="228" height="52" rx="14" fill="#FFD60A" stroke="#0F0F0F" stroke-width="2"/>
+    <text x="150" y="106" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#0F0F0F">Deadlines &amp; CS fees?</text>
+    <text x="150" y="123" font-family="JetBrains Mono, monospace" font-size="9.5" fill="#0F0F0F">EN · UR · AR · FR AUTO</text>
+
+    <!-- Chat Bubble 2 (Bot) -->
+    <rect x="26" y="156" width="292" height="92" rx="14" fill="#F5F2EB" stroke="#0F0F0F" stroke-width="2"/>
+    <rect x="42" y="176" width="190" height="10" rx="5" fill="#0F0F0F"/>
+    <rect x="42" y="196" width="248" height="9" rx="4" fill="#5C5B54" opacity="0.5"/>
+    <rect x="42" y="213" width="212" height="9" rx="4" fill="#5C5B54" opacity="0.35"/>
+    <rect x="42" y="229" width="132" height="9" rx="4" fill="#FFD60A" stroke="#0F0F0F" stroke-width="1"/>
+
+    <!-- Language Pills -->
+    <g transform="translate(26, 268)">
+      <rect width="58" height="28" rx="14" fill="#0F0F0F"/>
+      <text x="29" y="18" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#FFD60A">EN</text>
+      <rect x="68" width="58" height="28" rx="14" fill="#FFFFFF" stroke="#0F0F0F" stroke-width="2"/>
+      <text x="97" y="18" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#0F0F0F">UR</text>
+      <rect x="136" width="58" height="28" rx="14" fill="#FFFFFF" stroke="#0F0F0F" stroke-width="2"/>
+      <text x="165" y="18" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#0F0F0F">AR</text>
+      <rect x="204" width="58" height="28" rx="14" fill="#FFFFFF" stroke="#0F0F0F" stroke-width="2"/>
+      <text x="233" y="18" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#0F0F0F">ES</text>
+      <rect x="272" width="64" height="28" rx="14" fill="#FFD60A" stroke="#0F0F0F" stroke-width="2"/>
+      <text x="304" y="18" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" font-weight="700" fill="#0F0F0F">+20</text>
+    </g>
+
+    <!-- Input Bar -->
+    <rect x="26" y="320" width="336" height="44" rx="12" fill="#FFFFFF" stroke="#0F0F0F" stroke-width="2.5"/>
+    <text x="44" y="347" font-family="JetBrains Mono, monospace" font-size="11" fill="#5C5B54">Ask about any university...</text>
+    <rect x="314" y="326" width="40" height="32" rx="8" fill="#0F0F0F"/>
+    <path d="M326 342 L342 342 M336 336 L342 342 L336 348" fill="none" stroke="#FFD60A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
